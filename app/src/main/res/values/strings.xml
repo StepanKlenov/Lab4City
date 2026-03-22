@@ -1,3 +1,32 @@
 <resources>
-    <string name="app_name">Lab4City</string>
+    <string name="app_name">Мой Ижевск</string>
+
+    <string name="category_coffee">Кофейни</string>
+    <string name="category_parks">Парки</string>
+    <string name="category_culture">Культура</string>
+    <string name="category_shopping">Шопинг</string>
+
+    <string name="park_kirova_name">Парк им. Кирова</string>
+    <string name="park_kirova_desc">Центральный парк культуры и отдыха. Здесь можно прогуляться среди сосен, посетить зоопарк или прокатиться на аттракционах.</string>
+    <string name="park_kirova_address">ул. Кирова, 8</string>
+
+    <string name="tasty_coffee_name">Tasty Coffee</string>
+    <string name="tasty_coffee_desc">Знаменитая ижевская кофейня и обжарочный цех. Уютная атмосфера и лучший кофе в городе.</string>
+    <string name="tasty_address">ул. Пушкинская, 268</string>
+
+    <string name="naberezhnaya_name">Набережная Ижевского пруда</string>
+    <string name="naberezhnaya_desc">Длинная и красивая набережная, напоминающая петербургские виды. Отличное место для велопрогулок.</string>
+    <string name="naberezhnaya_address">ул. Береговая</string>
+
+    <string name="museum_kalashnikov_name">Музей Калашникова</string>
+    <string name="museum_kalashnikov_desc">Музейно-выставочный комплекс стрелкового оружия имени М.Т. Калашникова. Главная достопримечательность оружейной столицы.</string>
+    <string name="museum_address">ул. Бородина, 19</string>
+
+    <string name="sobor_name">Свято-Михайловский собор</string>
+    <string name="sobor_desc">Один из самых величественных храмов Удмуртии, расположенный на самой высокой точке города.</string>
+    <string name="sobor_address">ул. Карла Маркса, 222</string>
+
+    <string name="talisman_name">ТРК Талисман</string>
+    <string name="talisman_desc">Современный торговый центр с множеством брендов, кинотеатром и фуд-кортом.</string>
+    <string name="talisman_address">ул. Холмогорова, 11</string>
 </resources>
